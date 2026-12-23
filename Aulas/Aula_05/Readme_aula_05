@@ -1,0 +1,92 @@
+
+# Aula 05 — Tabelas Dinâmicas, Gráficos e Indicadores
+
+## 🎯 Objetivo
+
+Aprender a consolidar grandes volumes de informações, construir indicadores e desenvolver análises visuais utilizando Tabelas Dinâmicas e Gráficos Dinâmicos no Microsoft Excel 365.
+
+---
+
+## 📚 Conteúdos Estudados
+
+### Tabelas Dinâmicas
+
+- Organização de campos em linhas, colunas, valores e filtros.
+- Consolidação de informações.
+- Agrupamento de registros.
+- Análise de valores e quantidades.
+- Cruzamento de informações por diferentes dimensões.
+
+### Gráficos Dinâmicos
+
+- Gráficos de colunas.
+- Gráficos de barras.
+- Gráficos de rosca.
+- Gráficos de linhas.
+- Gráficos combinados.
+
+### Indicadores e Interatividade
+
+- Construção de KPIs (Key Performance Indicators).
+- Segmentação de Dados.
+- Conexões de Relatório.
+- Atualização de informações.
+
+---
+
+## 📝 Exercícios Desenvolvidos
+
+1. Construir uma Tabela Dinâmica para calcular o custo total de frete por transportadora.
+2. Contabilizar a quantidade de pedidos por transportadora.
+3. Analisar a distribuição de pedidos por transportadora e status.
+4. Criar gráficos para representar os resultados das análises.
+5. Desenvolver indicadores operacionais relacionados ao volume de pedidos, custos de frete e atrasos.
+6. Utilizar segmentações de dados para tornar as análises interativas.
+
+---
+
+## 📊 Indicadores Analisados
+
+Com base na base de dados utilizada nos exercícios, foram trabalhados os seguintes indicadores:
+
+| Indicador | Resultado |
+|---|---:|
+| Total de pedidos | 10 |
+| Custo total de frete | R$ 3.825 |
+| Pedidos atrasados | 4 |
+| Percentual de pedidos atrasados | 40% |
+| Transportadora com maior custo | Alfa |
+| Custo de frete da transportadora Alfa | R$ 1.375 |
+| Cidade com maior volume de pedidos | Franca |
+
+---
+
+## 💼 Aplicação Prática
+
+As Tabelas Dinâmicas e os gráficos permitem transformar bases de dados em informações gerenciais, facilitando a identificação de tendências, custos e oportunidades de melhoria.
+
+Na área logística, esses recursos são importantes para:
+
+- Acompanhar indicadores operacionais.
+- Avaliar o desempenho de transportadoras.
+- Monitorar custos de frete.
+- Identificar atrasos nas entregas.
+- Apoiar decisões operacionais por meio de informações consolidadas.
+
+---
+
+## 🛠️ Principais Conhecimentos Desenvolvidos
+
+- Consolidação de dados.
+- Construção de indicadores.
+- Análise por dimensões.
+- Visualização de informações.
+- Desenvolvimento de relatórios interativos.
+- Utilização de filtros e segmentações de dados.
+- Interpretação de indicadores operacionais.
+
+---
+
+## 📌 Resultado do Aprendizado
+
+Desenvolvimento de habilidades para consolidar, analisar e visualizar dados utilizando Tabelas Dinâmicas e gráficos, permitindo transformar informações operacionais em indicadores gerenciais e relatórios que apoiam a tomada de decisão.
