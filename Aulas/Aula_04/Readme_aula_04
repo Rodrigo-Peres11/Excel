@@ -1,0 +1,59 @@
+
+# Aula 04 — Matrizes Dinâmicas
+
+## 🎯 Objetivo
+
+Conhecer e aplicar funções de matrizes dinâmicas do Microsoft Excel 365 para filtrar, organizar e classificar informações automaticamente, facilitando a análise de dados.
+
+---
+
+## 📚 Conteúdos Estudados
+
+| Função | Descrição |
+|---|---|
+| **FILTRO** | Retorna registros que atendem a determinados critérios. |
+| **ÚNICO** | Identifica e retorna valores distintos de uma base. |
+| **CLASSIFICAR** | Organiza dados em ordem crescente ou decrescente. |
+| **CLASSIFICARPOR** | Classifica uma matriz com base em uma ou mais colunas de referência. |
+
+---
+
+## 📝 Exercícios Desenvolvidos
+
+1. Utilizar FILTRO para retornar somente os pedidos com status "Atrasado".
+2. Filtrar os pedidos atendidos por uma transportadora específica.
+3. Utilizar ÚNICO para identificar as transportadoras cadastradas sem duplicidades.
+4. Classificar os pedidos conforme a data de entrega prevista, em ordem crescente.
+5. Utilizar CLASSIFICARPOR para ordenar os pedidos conforme o valor do frete, em ordem decrescente.
+6. Combinar FILTRO e CLASSIFICARPOR para identificar pedidos atrasados e ordená-los pelo maior custo de frete.
+
+---
+
+## 💼 Aplicação Prática
+
+As matrizes dinâmicas permitem realizar análises mais flexíveis, reduzindo a necessidade de filtros manuais e fórmulas auxiliares.
+
+Na área logística, esses recursos são úteis para:
+
+- Gerar listas atualizadas de pedidos.
+- Identificar transportadoras cadastradas.
+- Filtrar pedidos conforme seus status.
+- Priorizar entregas com maiores custos de frete.
+- Identificar pedidos atrasados e facilitar o acompanhamento operacional.
+
+---
+
+## 🛠️ Principais Conhecimentos Desenvolvidos
+
+- Filtragem dinâmica de dados.
+- Identificação de valores únicos.
+- Classificação de registros.
+- Combinação de funções.
+- Automatização de análises em planilhas.
+- Manipulação de matrizes dinâmicas.
+
+---
+
+## 📌 Resultado do Aprendizado
+
+Desenvolvimento de habilidades para manipular e organizar bases de dados utilizando matrizes dinâmicas, permitindo automatizar consultas, gerar análises mais flexíveis e facilitar a identificação de informações relevantes para a tomada de decisão.
