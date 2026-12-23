@@ -1,0 +1,48 @@
+
+# Aula 01 — Funções de Busca
+
+## 🎯 Objetivo
+
+Desenvolver habilidades para localizar, consultar e cruzar informações entre diferentes bases de dados utilizando funções de busca do Microsoft Excel 365.
+
+---
+
+## 📚 Conteúdos Estudados
+
+- **PROCX:** busca informações em uma matriz e retorna valores correspondentes de outra matriz.
+- **ÍNDICE:** retorna o valor de uma célula com base em sua posição em um intervalo.
+- **CORRESP:** identifica a posição de determinado valor em um intervalo.
+- **ÍNDICE + CORRESP:** combinação de funções para realizar buscas flexíveis entre tabelas.
+
+---
+
+## 📝 Exercícios Desenvolvidos
+
+1. Utilizar funções de busca para localizar informações relacionadas aos pedidos.
+2. Consultar a transportadora responsável por determinado pedido.
+3. Retornar informações complementares, como região da transportadora.
+4. Aplicar a combinação ÍNDICE + CORRESP para localizar informações em diferentes colunas.
+
+---
+
+## 💼 Aplicação Prática
+
+As funções estudadas permitem cruzar informações de diferentes bases, facilitando consultas operacionais e análises de dados.
+
+Na área logística, esses recursos podem ser utilizados para relacionar pedidos, clientes, transportadoras e informações de entrega.
+
+---
+
+## 🛠️ Principais Conhecimentos Desenvolvidos
+
+- Cruzamento de informações entre tabelas.
+- Localização e consulta de registros.
+- Utilização de referências e matrizes.
+- Construção de fórmulas de busca.
+- Recuperação de informações a partir de diferentes bases de dados.
+
+---
+
+## 📌 Resultado do Aprendizado
+
+Desenvolvimento de habilidades para realizar consultas e cruzamentos de dados utilizando funções de busca, permitindo automatizar pesquisas e facilitar a análise de informações operacionais.
