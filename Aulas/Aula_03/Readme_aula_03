@@ -1,0 +1,66 @@
+# Aula 03 — Funções de Texto, Datas e Tratamento de Erros
+
+## 🎯 Objetivo
+
+Desenvolver habilidades para manipular informações textuais, trabalhar com datas e tratar inconsistências em bases de dados utilizando recursos do Microsoft Excel 365.
+
+---
+
+## 📚 Conteúdos Estudados
+
+### Funções de Texto
+
+- **ESQUERDA:** extrai caracteres do início de um texto.
+- **DIREITA:** extrai caracteres do final de um texto.
+- **EXT.TEXTO:** extrai caracteres de uma posição específica.
+- **ARRUMAR:** remove espaços desnecessários.
+- **CONCAT:** combina textos de diferentes células.
+
+### Funções de Datas
+
+- **HOJE:** retorna a data atual.
+- **DIAS:** calcula a diferença entre duas datas.
+- **TEXTO:** permite formatar valores e datas como texto.
+
+### Tratamento de Erros
+
+- **SEERRO:** permite definir um resultado alternativo quando uma fórmula retorna erro.
+
+---
+
+## 📝 Exercícios Desenvolvidos
+
+1. Extrair partes específicas de códigos de identificação.
+2. Limpar informações textuais e remover espaços desnecessários.
+3. Combinar informações de diferentes colunas.
+4. Calcular intervalos entre datas.
+5. Classificar pedidos conforme os prazos de entrega.
+6. Combinar PROCX e SEERRO para tratar situações em que uma informação não é encontrada.
+7. Extrair informações de datas para facilitar análises.
+
+---
+
+## 💼 Aplicação Prática
+
+O tratamento de textos e datas é fundamental para garantir a qualidade das informações utilizadas em análises.
+
+Na área logística, essas funções podem auxiliar na padronização de cadastros, identificação de pedidos e acompanhamento de prazos de entrega.
+
+Esses recursos também contribuem para a preparação e organização de bases de dados antes da construção de relatórios e indicadores.
+
+---
+
+## 🛠️ Principais Conhecimentos Desenvolvidos
+
+- Manipulação de informações textuais.
+- Tratamento e manipulação de datas.
+- Padronização de dados.
+- Tratamento de erros em fórmulas.
+- Combinação de funções.
+- Preparação de informações para análise.
+
+---
+
+## 📌 Resultado do Aprendizado
+
+Desenvolvimento de habilidades para manipular, padronizar e tratar informações textuais e temporais, contribuindo para a melhoria da qualidade dos dados e a confiabilidade das análises realizadas.
