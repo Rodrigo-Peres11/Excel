@@ -1,0 +1,66 @@
+# Aula 06 — Power Query e Processos de ETL
+
+## Objetivo
+
+Aprender a utilizar o Power Query para importar, transformar, padronizar e organizar bases de dados, desenvolvendo conhecimentos relacionados aos processos de ETL (Extract, Transform, Load).
+
+## Conteúdos estudados
+
+### Conceitos de ETL
+
+- **Extract (Extração):** obtenção de dados de diferentes fontes.
+- **Transform (Transformação):** limpeza, padronização e organização das informações.
+- **Load (Carregamento):** disponibilização dos dados tratados para análise.
+
+### Power Query
+
+- Importação de dados a partir de tabelas do Excel.
+- Conhecimento do Editor do Power Query.
+- Identificação e gerenciamento de etapas aplicadas.
+- Remoção de duplicidades.
+- Tratamento de valores nulos.
+- Padronização de informações textuais.
+- Definição de tipos de dados.
+- Criação de colunas condicionais.
+- Mesclagem de consultas (Merge Queries).
+- Anexação de consultas (Append Queries).
+- Carregamento e atualização dos dados.
+
+## Exercícios desenvolvidos
+
+1. Importar uma base de pedidos para o Editor do Power Query.
+2. Identificar e remover registros duplicados utilizando o identificador do pedido.
+3. Padronizar os nomes das transportadoras, eliminando espaços desnecessários e corrigindo diferenças de escrita.
+4. Tratar valores nulos na coluna de valor do frete.
+5. Corrigir os tipos de dados das colunas, incluindo datas, números e textos.
+6. Criar uma coluna condicional para classificar os custos de frete em "Alto Custo" e "Custo Regular".
+7. Mesclar a base de pedidos com um cadastro de transportadoras para adicionar a informação de região.
+8. Carregar a base tratada em uma nova aba do Excel.
+
+### Desafio complementar
+
+Adicionar um novo pedido à base original e atualizar a consulta para verificar se as transformações são aplicadas automaticamente.
+
+O desafio também envolveu validar a classificação do frete e a região correspondente à transportadora.
+
+## Aplicação prática
+
+O Power Query permite automatizar etapas de preparação de dados, reduzindo atividades manuais e melhorando a consistência das informações utilizadas em análises.
+
+Na área de logística, pode ser utilizado para consolidar bases de pedidos, padronizar cadastros de transportadoras, tratar inconsistências e preparar dados para relatórios gerenciais.
+
+## Principais conhecimentos desenvolvidos
+
+- Conceitos de ETL.
+- Importação e transformação de dados.
+- Limpeza e padronização de bases.
+- Tratamento de valores nulos e duplicidades.
+- Mesclagem e anexação de consultas.
+- Automatização de processos de preparação de dados.
+- Atualização de consultas.
+
+## Conclusão da trilha de Excel
+
+Com a conclusão desta aula, foram desenvolvidos conhecimentos em funções de busca, cálculos condicionais, manipulação de textos e datas, matrizes dinâmicas, Tabelas Dinâmicas, indicadores e Power Query.
+
+Esses conhecimentos formam uma base importante para avançar no aprendizado de ferramentas de Business Intelligence, especialmente Power BI.
