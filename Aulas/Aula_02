@@ -1,0 +1,50 @@
+
+# Aula 02 — Funções Condicionais e Cálculos por Critérios
+
+## 🎯 Objetivo
+
+Aprender a realizar cálculos e análises considerando critérios específicos, permitindo segmentar informações e gerar indicadores operacionais utilizando funções do Microsoft Excel 365.
+
+---
+
+## 📚 Conteúdos Estudados
+
+- **SOMASES:** soma valores que atendem a um ou mais critérios.
+- **CONT.SES:** contabiliza registros que atendem a múltiplos critérios.
+- **MÉDIASES:** calcula médias considerando condições específicas.
+- **SE:** realiza testes lógicos e retorna resultados conforme as condições estabelecidas.
+
+---
+
+## 📝 Exercícios Desenvolvidos
+
+1. Calcular o custo total de frete considerando critérios específicos.
+2. Contabilizar pedidos de acordo com transportadoras e outras condições.
+3. Calcular o custo médio de frete utilizando critérios de análise.
+4. Classificar custos de frete utilizando condições lógicas.
+5. Combinar funções condicionais para analisar diferentes cenários operacionais.
+
+---
+
+## 💼 Aplicação Prática
+
+As funções condicionais permitem construir análises direcionadas, como identificar custos por transportadora, contabilizar pedidos atrasados e calcular médias de despesas logísticas.
+
+Na área de análise de dados, esses recursos possibilitam segmentar informações, comparar resultados e desenvolver indicadores para apoiar a tomada de decisão.
+
+---
+
+## 🛠️ Principais Conhecimentos Desenvolvidos
+
+- Cálculos condicionais.
+- Contagem de registros por critérios.
+- Análise de médias.
+- Aplicação de testes lógicos.
+- Combinação de funções.
+- Construção de indicadores operacionais.
+
+---
+
+## 📌 Resultado do Aprendizado
+
+Desenvolvimento de habilidades para realizar cálculos e análises com múltiplos critérios, permitindo transformar bases de dados em informações relevantes para o acompanhamento de custos e desempenho operacional.
